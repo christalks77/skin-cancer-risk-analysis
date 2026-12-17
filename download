@@ -1,0 +1,27 @@
+# Raw or restricted datasets and database exports
+data/
+raw/
+private/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.dump
+*.backup
+*.db
+*.sqlite
+*.sql.gz
+
+# Credentials and local configuration
+.env
+.env.*
+.pgpass
+*.pem
+*.key
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
